@@ -1,6 +1,8 @@
 {
   "_note": "Per-repo inputs for the SV Way compliance checker (canonical copy: Stadium-Ventures/sv-registry scripts/compliance/sv-way-check.cjs). Authored 2026-07-29 (WP1 role-declaration pass); values established by reading this repo's files, not inference.",
   "repo": "Stadium-Ventures/stadium-dossier",
+  "flywheel_phase": ["deal-intake", "scouting"],
+  "_flywheel_phase_why": "From its sv-internal-hub card (registry/stadium-dossier.json flywheel_phase), copied 2026-12-16 (BE 12/16 config pass via PMA). The hub's five phases: scouting, deal-intake, athlete-dev, field-ops, evidentiary-finance.",
   "role": "surface",
   "_roles_why": "Read from README.md (stock Vite template), src/App.jsx, src/lib/supabase.js, src/data/formConfig.js. This is a React/Vite athlete-intake form (multi-step dossier wizard: biographical, preferences, schedule, medical, Four Pillars, guardian consent). It is a capture-in surface: submissions are INSERTed into a Supabase table 'dossier_submissions' (insert-only RLS for the anon role — the app cannot read data back). The repo itself holds no canonical data trees; the form-field definitions live in src/data/formConfig.js as app config.",
   "canon_trees": [],
